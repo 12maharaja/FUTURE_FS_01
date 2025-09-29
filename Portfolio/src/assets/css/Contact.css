@@ -1,0 +1,59 @@
+.contact-section {
+  background: linear-gradient(135deg, #000000, #0a0a1a);
+  padding: 100px 20px;
+  color: #ffffff;
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.contact-title span {
+  color: #00aaff;
+  text-shadow: 0px 0px 10px rgba(0, 170, 255, 0.6);
+}
+
+.contact-card {
+  background: #111;
+  border-radius: 15px;
+  box-shadow: 0px 8px 25px rgba(0, 170, 255, 0.2);
+  color: #ffffff;
+}
+
+.contact-input {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.contact-input:focus {
+  background: #111;
+  border-color: #00aaff;
+  box-shadow: 0px 0px 8px rgba(0, 170, 255, 0.6);
+  color: #ffffff;
+}
+
+.contact-btn {
+  font-size: 1rem;
+  padding: 10px 25px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 0px 15px rgba(0, 170, 255, 0.6);
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .contact-title {
+    font-size: 2rem;
+  }
+  .contact-card {
+    padding: 25px 20px;
+  }
+}
